@@ -4,6 +4,6 @@
 
 officially recognized as the Lucy Steel and Steve Harrington of ponytown!
 
-funny valentine fans iwec or dniuid .. :(
+funny valentine fans dni especially yumeshippers and people who say theyre "dio irl" you arent dio youre just trying to be an edgelord. 
 
 Art creds : vvisti on tumblr
